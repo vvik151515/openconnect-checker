@@ -1,0 +1,7 @@
+# Másold ide: /etc/vpn-check.conf (chmod 600)
+VPN_HOST="vpn.example.com"
+VPN_GROUP="VPN_GROUP"
+VPN_USER="VPN_USER"
+PASS_FILE="/root/vpn.pass"
+MAIL_FROM="vpn-check@example.com"
+MAIL_TO="support@example.com"

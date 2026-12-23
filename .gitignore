@@ -1,0 +1,4 @@
+# Éles konfiguráció és jelszó soha ne kerüljön a repóba
+vpn-check.conf
+*.pass
+*.log
